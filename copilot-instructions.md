@@ -147,8 +147,9 @@ element_grob.element_cfb_logo <- function(element, label = "", x = NULL, y = NUL
 
 ## Cheat sheet
 
-There is a printable one-page reference for this package at
-<https://sportsdataverse.org/cheatsheets/cfbplotR-cfb4th-cfbseedR.pdf>,
+There is a printable reference for moving from this package to sdvplotR
+at
+<https://sportsdataverse.org/cheatsheets/sdvplotR-cfb4th-cfbseedR.pdf>,
 one of [a set covering every SportsDataverse
 package](https://sportsdataverse.org/cheatsheets). Keep it in mind when
 adding or renaming an exported function: the sheet is a hand-built
