@@ -139,7 +139,7 @@ website](https://cfbplotR.sportsdataverse.org).
 - Vignette: [Using cfbplotR](https://cfbplotR.sportsdataverse.org/articles/tutorial.html)
 - [NEWS / changelog](https://cfbplotR.sportsdataverse.org/news/index.html)
 
-There is also a printable [**`cfbplotR` cheat sheet (PDF)**](https://sportsdataverse.org/cheatsheets/cfbplotR-cfb4th-cfbseedR.pdf), one of [a set covering every SportsDataverse package](https://sportsdataverse.org/cheatsheets).
+There is also a printable [**cheat sheet (PDF)**](https://sportsdataverse.org/cheatsheets/sdvplotR-cfb4th-cfbseedR.pdf) that maps each cfbplotR function to its **`sdvplotR`** replacement, one of [a set covering every SportsDataverse package](https://sportsdataverse.org/cheatsheets).
 
 
 ## **Companion packages**
@@ -203,9 +203,9 @@ stars](https://img.shields.io/github/stars/sportsdataverse/cfbplotR.svg?color=ee
 <!-- cheatsheet-section -->
 ## **Cheat sheet**
 
-A printable one-page reference for **`cfbplotR`**, shared with **`cfb4th`** and **`cfbseedR`**.
+A printable reference for college football plots with **`sdvplotR`** (`league = "cfb"`), including a cfbplotR → sdvplotR function map, shared with **`cfb4th`** and **`cfbseedR`**.
 
-📄 **[Download the cfbplotR / cfb4th / cfbseedR cheat sheet (PDF)](https://sportsdataverse.org/cheatsheets/cfbplotR-cfb4th-cfbseedR.pdf)**
+📄 **[Download the sdvplotR / cfb4th / cfbseedR cheat sheet (PDF)](https://sportsdataverse.org/cheatsheets/sdvplotR-cfb4th-cfbseedR.pdf)**
 
 Free to download, print and hand out; light and dark, US Letter landscape.
 Every SportsDataverse package has one — browse them all at
