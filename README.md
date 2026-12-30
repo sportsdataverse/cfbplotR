@@ -68,7 +68,8 @@ Rscript -e "pak::local_install()"  # or: Rscript -e "devtools::install()"
 install.packages("sdvplotR")
 ```
 
-The functions keep their shape. Swap `cfb` for `sdv` in the name and add `league = "cfb"`:
+The functions do the same jobs. Swap `cfb` for `sdv` in the name, add `league = "cfb"`, and name the other arguments, because `league`
+is not in the same place in every function:
 
 ``` r
 # cfbplotR
@@ -86,11 +87,11 @@ geom_sdv_logos(aes(team = team), league = "cfb", width = 0.075)
 | `scale_x_cfb()`, `scale_y_cfb()` and their `_headshots()` forms | `scale_x_sdv()`, `scale_y_sdv()` and their `_headshots()` forms |
 | `theme_x_cfb()`, `theme_y_cfb()` | `theme_x_sdv()`, `theme_y_sdv()` (no `league`) |
 | `gt_fmt_cfb_logo()`, `gt_fmt_cfb_wordmark()`, `gt_fmt_cfb_headshot()` | `gt_sdv_logos()`, `gt_sdv_wordmarks()`, `gt_sdv_headshots()` |
-| `gt_cfb_cols_label()` | `gt_sdv_cols_label()` |
+| `gt_cfb_cols_label(Georgia, Alabama)` | `gt_sdv_cols_label(columns = c(Georgia, Alabama), league = "cfb")` |
 | `gt_merge_stack_team_color()` | the same name, with `league = "cfb"` |
 | `cfb_team_tiers()`, `cfb_team_factor()` | `sdv_team_tiers()`, `sdv_team_factor()` |
 | `clean_school_names()`, `clean_team_abbrs()` | `sdv_clean_names()` |
-| `valid_team_names()` | `sdv_teams("cfb")`, with `division = "FBS"` for one division |
+| `valid_team_names()` | `sdv_teams("cfb")$location`, with `division = "FBS"` for one division and `include_conferences = TRUE` for the conferences too |
 | `add_athlete_id_col()` | `sdv_add_athlete_id()` |
 | `ggpreview()` | `sdv_ggpreview()` |
 | `ggtitle_image()`, `theme_title_image()` | the same names; `ggtitle_image()` takes `league = "cfb"` |
@@ -99,9 +100,11 @@ geom_sdv_logos(aes(team = team), league = "cfb", width = 0.075)
 
 Two things to check:
 
-- Every FBS name that `cfbplotR` knows works in `sdvplotR`. Some short spellings of smaller schools, such as
-  `"Angelo St."`, do not: `sdv_suggest()` proposes the name to use.
-- `sdv_team_factor()` may put the levels in another order than `cfb_team_factor()`, which sorts by name.
+- The school names of every FBS team work in both. About 270 other names that `cfbplotR` knows do not: short spellings of
+  Division II and III schools (`"Angelo St."`), some conference names, and basketball schools without a football team, which are in
+  `league = "mbb"`. `sdv_suggest()` proposes the name to use.
+- `sdv_team_factor()` keeps each value as you wrote it and can order the levels differently. `cfb_team_factor()` cleans the
+  names and sorts by them, so run `sdv_clean_names()` first if your data spells a team two ways.
 
 ## **Usage**
 
