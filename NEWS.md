@@ -9,6 +9,7 @@
 
 # cfbplotR 0.1.0
 
+* **cfbplotR is superseded by [sdvplotR](https://sdvplotR.sportsdataverse.org/)**, now on CRAN. Existing code keeps working and serious bugs still get fixed; new features go to sdvplotR. The README lists the replacement for each function.
 * **Rebuilt on the [ggpath](https://mrcaseb.github.io/ggpath/) foundation** (the nflplotR/nbaplotR pattern). cfbplotR now resolves a CFB identifier to an image path and delegates all rendering — caching, aspect ratio, alpha, colorization — to ggpath.
 * Dropped the `magick`, `RCurl`, `base64enc`, and `purrr` dependencies; added `ggpath (>= 1.1.0)`. Raised the requirements to `R (>= 4.1.0)` and `ggplot2 (>= 4.0.0)` (matching ggpath's S7 theme elements).
 * The public API is preserved: `geom_from_path()`, `element_path()`, `ggpreview()`, and related generics remain available (`geom_from_path()` and friends are now re-exported from ggpath).

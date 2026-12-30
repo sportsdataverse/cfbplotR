@@ -23,6 +23,7 @@
 
 `cfbplotR` provides ggplot2 geoms, theme elements, scales, and gt table helpers for visualizing college-football logos, wordmarks, and player headshots — the CFB analogue of [`nflplotR`](https://nflplotr.nflverse.com). It is built on top of the [`ggpath`](https://github.com/mrcaseb/ggpath) package (the nflplotR/nbaplotR pattern), which handles image fetching, caching, colorizing, and alpha-transparency rendering. Companion package: [`cfbfastR`](https://cfbfastR.sportsdataverse.org) (Suggests) for CFB data.
 
+- **Status**: superseded by [`sdvplotR`](https://github.com/sportsdataverse/sdvplotR), which is on CRAN. Fix serious bugs only; new features go there. The README's *Moving to sdvplotR* table maps the functions
 - **Version**: 0.1.0 (per `DESCRIPTION`)
 - **R Requirement**: >= 4.1.0; `ggplot2 (>= 4.0.0)`, `ggpath (>= 1.1.0)` (S7 theme elements)
 - **License**: MIT
