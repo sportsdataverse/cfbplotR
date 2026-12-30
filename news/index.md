@@ -2,6 +2,11 @@
 
 ## cfbplotR 0.1.0
 
+- **cfbplotR is superseded by
+  [sdvplotR](https://sdvplotR.sportsdataverse.org/)**, now on CRAN.
+  Existing code keeps working and serious bugs still get fixed; new
+  features go to sdvplotR. The README lists the replacement for each
+  function.
 - **Rebuilt on the [ggpath](https://mrcaseb.github.io/ggpath/)
   foundation** (the nflplotR/nbaplotR pattern). cfbplotR now resolves a
   CFB identifier to an image path and delegates all rendering — caching,

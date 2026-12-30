@@ -65,12 +65,12 @@ head(team_plot_data)
     ## # A tibble: 6 × 7
     ##   team          rush_epa n_rush pass_epa n_pass conference mascot      
     ##   <chr>            <dbl>  <dbl>    <dbl>  <dbl> <chr>      <chr>       
-    ## 1 Alabama         0.0502    105   0.0589    131 SEC        Crimson Tide
-    ## 2 Arizona         0.178      31  -0.140      53 Pac-12     Wildcats    
-    ## 3 Arizona State   0.256      65  -0.123      46 Pac-12     Sun Devils  
-    ## 4 Arkansas        0.311      93  -0.543      48 SEC        Razorbacks  
-    ## 5 Auburn          0.299      63   0.156      65 SEC        Tigers      
-    ## 6 Baylor          0.185      86  -0.372      41 Big 12     Bears
+    ## 1 Alabama         0.0124    105   0.0743    131 SEC        Crimson Tide
+    ## 2 Arizona         0.244      31  -0.0589     53 Pac-12     Wildcats    
+    ## 3 Arizona State   0.235      64  -0.0584     46 Pac-12     Sun Devils  
+    ## 4 Arkansas        0.311      93  -0.552      48 SEC        Razorbacks  
+    ## 5 Auburn          0.302      62   0.199      65 SEC        Tigers      
+    ## 6 Baylor          0.120      83  -0.298      41 Big 12     Bears
 
 ### Plotting with cfbplotR
 

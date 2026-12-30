@@ -1,5 +1,13 @@
 # **cfbplotR**
 
+> **`cfbplotR` is superseded by
+> [`sdvplotR`](https://sdvplotR.sportsdataverse.org/)**, which is [on
+> CRAN](https://cran.r-project.org/package=sdvplotR) and does the same
+> for college football and dozens of other leagues. Existing `cfbplotR`
+> code keeps working and serious bugs still get fixed, but new features
+> go to `sdvplotR`. [How to move your code](#moving-to-sdvplotr) takes a
+> few minutes.
+
 [**`cfbplotR`**](https://cfbplotR.sportsdataverse.org/) is an R package
 for plotting College Football (CFB) team logos, player headshots,
 wordmarks, and conference logos in
@@ -54,6 +62,58 @@ git clone https://github.com/sportsdataverse/cfbplotR
 cd cfbplotR
 Rscript -e "pak::local_install()"  # or: Rscript -e "devtools::install()"
 ```
+
+## **Moving to sdvplotR**
+
+``` r
+
+install.packages("sdvplotR")
+```
+
+The functions do the same jobs. Swap `cfb` for `sdv` in the name, add
+`league = "cfb"`, and name the other arguments, because `league` is not
+in the same place in every function:
+
+``` r
+
+# cfbplotR
+geom_cfb_logos(aes(team = team), width = 0.075)
+
+# sdvplotR
+geom_sdv_logos(aes(team = team), league = "cfb", width = 0.075)
+```
+
+| cfbplotR | sdvplotR |
+|----|----|
+| [`geom_cfb_logos()`](https://cfbplotR.sportsdataverse.org/reference/geom_cfb_logos.md), [`geom_cfb_wordmarks()`](https://cfbplotR.sportsdataverse.org/reference/geom_cfb_wordmarks.md), [`geom_cfb_headshots()`](https://cfbplotR.sportsdataverse.org/reference/geom_cfb_headshots.md) | `geom_sdv_logos()`, `geom_sdv_wordmarks()`, `geom_sdv_headshots()` |
+| [`element_cfb_logo()`](https://cfbplotR.sportsdataverse.org/reference/element.md), [`element_cfb_wordmark()`](https://cfbplotR.sportsdataverse.org/reference/element.md), [`element_cfb_headshot()`](https://cfbplotR.sportsdataverse.org/reference/element.md) | `element_sdv_logo()`, `element_sdv_wordmark()`, `element_sdv_headshot()` |
+| [`scale_color_cfb()`](https://cfbplotR.sportsdataverse.org/reference/scale_color_cfb.md), [`scale_fill_cfb()`](https://cfbplotR.sportsdataverse.org/reference/scale_color_cfb.md) | `scale_color_sdv()`, `scale_fill_sdv()` |
+| [`scale_x_cfb()`](https://cfbplotR.sportsdataverse.org/reference/scale_axes_cfb.md), [`scale_y_cfb()`](https://cfbplotR.sportsdataverse.org/reference/scale_axes_cfb.md) and their `_headshots()` forms | `scale_x_sdv()`, `scale_y_sdv()` and their `_headshots()` forms |
+| [`theme_x_cfb()`](https://cfbplotR.sportsdataverse.org/reference/theme_cfb.md), [`theme_y_cfb()`](https://cfbplotR.sportsdataverse.org/reference/theme_cfb.md) | `theme_x_sdv()`, `theme_y_sdv()` (no `league`) |
+| [`gt_fmt_cfb_logo()`](https://cfbplotR.sportsdataverse.org/reference/gt_cfb.md), [`gt_fmt_cfb_wordmark()`](https://cfbplotR.sportsdataverse.org/reference/gt_cfb.md), [`gt_fmt_cfb_headshot()`](https://cfbplotR.sportsdataverse.org/reference/gt_cfb.md) | `gt_sdv_logos()`, `gt_sdv_wordmarks()`, `gt_sdv_headshots()` |
+| `gt_cfb_cols_label(Georgia, Alabama)` | `gt_sdv_cols_label(columns = c(Georgia, Alabama), league = "cfb")` |
+| [`gt_merge_stack_team_color()`](https://cfbplotR.sportsdataverse.org/reference/gt_stack_team.md) | the same name, with `league = "cfb"` |
+| [`cfb_team_tiers()`](https://cfbplotR.sportsdataverse.org/reference/cfb_team_tiers.md), [`cfb_team_factor()`](https://cfbplotR.sportsdataverse.org/reference/cfb_team_factor.md) | `sdv_team_tiers()`, `sdv_team_factor()` |
+| [`clean_school_names()`](https://cfbplotR.sportsdataverse.org/reference/clean_school_names.md), [`clean_team_abbrs()`](https://cfbplotR.sportsdataverse.org/reference/clean_team_abbrs.md) | `sdv_clean_names()`, with `league = "cfb"`; `school =` is now `x =` |
+| [`valid_team_names()`](https://cfbplotR.sportsdataverse.org/reference/valid_team_names.md) | `sdv_teams("cfb")$location`, with `division = "FBS"` for one division and `include_conferences = TRUE` for the conferences too |
+| [`add_athlete_id_col()`](https://cfbplotR.sportsdataverse.org/reference/add_athlete_id_col.md) | `sdv_add_athlete_id()` |
+| [`ggpreview()`](https://cfbplotR.sportsdataverse.org/reference/ggpreview.md) | `sdv_ggpreview()` |
+| [`ggtitle_image()`](https://cfbplotR.sportsdataverse.org/reference/ggtitle_image.md), [`theme_title_image()`](https://cfbplotR.sportsdataverse.org/reference/ggtitle_image.md) | the same names; [`ggtitle_image()`](https://cfbplotR.sportsdataverse.org/reference/ggtitle_image.md) takes `league = "cfb"` |
+| [`.cfbplotR_clear_cache()`](https://cfbplotR.sportsdataverse.org/reference/dot-cfbplotR_clear_cache.md) | `sdv_clear_cache()`, which takes no arguments |
+| [`geom_from_path()`](https://mrcaseb.github.io/ggpath/reference/geom_from_path.html), [`element_path()`](https://mrcaseb.github.io/ggpath/reference/element_path.html), [`geom_mean_lines()`](https://mrcaseb.github.io/ggpath/reference/geom_lines.html) and the other `ggpath` functions | the same names |
+
+Two things to check:
+
+- The school names of every FBS team work in both. About 270 other names
+  that `cfbplotR` knows do not: short spellings of Division II and III
+  schools (`"Angelo St."`), some conference names, and basketball
+  schools without a football team, which are in `league = "mbb"`.
+  `sdv_suggest()` proposes the name to use.
+- `sdv_team_factor()` keeps each value as you wrote it and can order the
+  levels differently.
+  [`cfb_team_factor()`](https://cfbplotR.sportsdataverse.org/reference/cfb_team_factor.md)
+  cleans the names and sorts by them, so run `sdv_clean_names()` first
+  if your data spells a team two ways.
 
 ## **Usage**
 
@@ -148,8 +208,8 @@ package](https://sportsdataverse.org/cheatsheets).
 - [**`cfbfastR`**](https://cfbfastR.sportsdataverse.org/) supplies the
   college football play-by-play, team and player data to plot.
 - [**`sdvplotR`**](https://sdvplotR.sportsdataverse.org/) brings the
-  same logo, color and table toolkit to 49 leagues, college football
-  included.
+  same logo, color and table toolkit to dozens of leagues, college
+  football included, and replaces this package.
 - [**`ggpath`**](https://mrcaseb.github.io/ggpath/) is the image engine
   underneath, and [**`nflplotR`**](https://nflplotr.nflverse.com/) is
   the NFL counterpart whose conventions `cfbplotR` follows.

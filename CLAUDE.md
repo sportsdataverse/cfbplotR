@@ -29,6 +29,10 @@ colorizing, and alpha-transparency rendering. Companion package:
 [`cfbfastR`](https://cfbfastR.sportsdataverse.org) (Suggests) for CFB
 data.
 
+- **Status**: superseded by
+  [`sdvplotR`](https://github.com/sportsdataverse/sdvplotR), which is on
+  CRAN. Fix serious bugs only; new features go there. The README’s
+  *Moving to sdvplotR* table maps the functions
 - **Version**: 0.1.0 (per `DESCRIPTION`)
 - **R Requirement**: \>= 4.1.0; `ggplot2 (>= 4.0.0)`,
   `ggpath (>= 1.1.0)` (S7 theme elements)
