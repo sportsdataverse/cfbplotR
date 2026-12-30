@@ -8,7 +8,8 @@ Authors@R: c(
            comment = c(ORCID = "0000-0002-7194-9067"))
   )
 Description: A set of functions to visualize College Football analysis in
-    'ggplot2'.
+    'ggplot2'. Superseded by 'sdvplotR', which has the same functions for
+    college football and many other leagues.
 License: MIT + file LICENSE
 URL: https://cfbplotR.sportsdataverse.org,
     https://github.com/sportsdataverse/cfbplotR
