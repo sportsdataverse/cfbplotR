@@ -102,12 +102,12 @@ geom_sdv_logos(aes(team = team), league = "cfb", width = 0.075)
 | `gt_cfb_cols_label(Georgia, Alabama)` | `gt_sdv_cols_label(columns = c(Georgia, Alabama), league = "cfb")` |
 | `gt_merge_stack_team_color()` | the same name, with `league = "cfb"` |
 | `cfb_team_tiers()`, `cfb_team_factor()` | `sdv_team_tiers()`, `sdv_team_factor()` |
-| `clean_school_names()`, `clean_team_abbrs()` | `sdv_clean_names()` |
+| `clean_school_names()`, `clean_team_abbrs()` | `sdv_clean_names()`, with `league = "cfb"`; `school =` is now `x =` |
 | `valid_team_names()` | `sdv_teams("cfb")$location`, with `division = "FBS"` for one division and `include_conferences = TRUE` for the conferences too |
 | `add_athlete_id_col()` | `sdv_add_athlete_id()` |
 | `ggpreview()` | `sdv_ggpreview()` |
 | `ggtitle_image()`, `theme_title_image()` | the same names; `ggtitle_image()` takes `league = "cfb"` |
-| `.cfbplotR_clear_cache()` | `sdv_clear_cache()` |
+| `.cfbplotR_clear_cache()` | `sdv_clear_cache()`, which takes no arguments |
 | `geom_from_path()`, `element_path()`, `geom_mean_lines()` and the other `ggpath` functions | the same names |
 
 Two things to check:
