@@ -267,6 +267,10 @@ with **`cfb4th`** and **`cfbseedR`**.
 📄 **[Download the sdvplotR / cfb4th / cfbseedR cheat sheet
 (PDF)](https://sportsdataverse.org/cheatsheets/sdvplotR-cfb4th-cfbseedR.pdf)**
 
+**`sdvplotR`** also has its own sheet, for all of its leagues:
+**[Download the sdvplotR cheat sheet
+(PDF)](https://sportsdataverse.org/cheatsheets/sdvplotR.pdf)**.
+
 Free to download, print and hand out; light and dark, US Letter
 landscape. Every SportsDataverse package has one — browse them all at
 **[sportsdataverse.org/cheatsheets](https://sportsdataverse.org/cheatsheets)**.
