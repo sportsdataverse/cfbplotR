@@ -10,6 +10,7 @@
 - [Theme Element Pattern](#theme-element-pattern)
 - [Testing](#testing)
 - [After Changing Code](#after-changing-code)
+- [Cheat sheet](#cheat-sheet)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

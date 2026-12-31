@@ -14,6 +14,7 @@
 - [Documentation Maintenance](#documentation-maintenance)
 - [Commit Convention](#commit-convention)
 - [Common Pitfalls](#common-pitfalls)
+- [Cheat sheet](#cheat-sheet)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
