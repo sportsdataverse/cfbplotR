@@ -259,5 +259,6 @@ Prefer scoped subjects when useful (`feat(geom):`, `fix(elements):`, `docs(readm
 
 There is a printable reference for moving from this package to sdvplotR at
 <https://sportsdataverse.org/cheatsheets/sdvplotR-cfb4th-cfbseedR.pdf>, one of [a set covering every SportsDataverse package](https://sportsdataverse.org/cheatsheets).
-Keep it in mind when adding or renaming an exported function: the sheet is a
+sdvplotR's own sheet is at <https://sportsdataverse.org/cheatsheets/sdvplotR.pdf>.
+Keep the first one in mind when adding or renaming an exported function: the sheet is a
 hand-built canvas, so a surface change means the sheet needs a revision too.
