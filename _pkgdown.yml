@@ -196,6 +196,8 @@ navbar:
         href: https://sportsdataverse.org/
       - text: "Cheat Sheet (PDF)"
         href: https://sportsdataverse.org/cheatsheets/sdvplotR-cfb4th-cfbseedR.pdf
+      - text: "sdvplotR Cheat Sheet (PDF)"
+        href: https://sportsdataverse.org/cheatsheets/sdvplotR.pdf
       - text: --------------------------------
       - text: "R Packages"
       - text: sportsdataverse-R
